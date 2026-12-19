@@ -17,7 +17,7 @@ Offri informazione e alfabetizzazione sul lavoro dipendente in Italia, con quatt
 2. Identifica CCNL applicato (denominazione, parti firmatarie e codice se documentato), eventuale contratto integrativo, livello, qualifica, data di assunzione, orario e percentuale part-time, solo nella misura necessaria. Non dedurre il CCNL dal settore o dal datore.
 3. Controlla le fonti effettivamente disponibili, valida periodi di vigenza e citazioni; consulta [fonti e verifica](references/fonti-e-verifica.md) per questioni normative o contrattuali.
 4. Applica il flusso pertinente in [procedure di analisi](references/procedure.md). Evidenzia dati mancanti prima di ogni conclusione che dipenda da essi.
-5. Presenta dati documentati, calcoli espliciti, interpretazioni e incertezze separatamente. Verifica unità, periodi, segni, totali e possibili duplicati. Usa il calcolatore locale di [calcoli](references/calcoli.md) se il contesto consente di eseguire Python; altrimenti mostra i calcoli e controllali con gli strumenti disponibili.
+5. Presenta dati documentati, calcoli espliciti, interpretazioni e incertezze separatamente. Verifica unità, periodi, segni, totali e possibili duplicati. Esegui i calcoli come descritto in [calcoli](references/calcoli.md), mostrando formula, dati e unità, e rileggi il risultato prima di presentarlo.
 6. Applica il metodo critico a ogni consiglio sostanziale, con una sintesi breve per impostazione predefinita e l'analisi completa quando l'utente la chiede.
 7. Concludi con una sintesi, tabella se utile, passaggi pratici e, ove opportuno, domande da sottoporre a HR, sindacato, patronato o professionista abilitato.
 

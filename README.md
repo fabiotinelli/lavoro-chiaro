@@ -6,8 +6,8 @@ Autore: Fabio Tinelli
 
 ## Contenuto
 
-- `chatgpt/`: plugin per ChatGPT (manifest con blocco `com.openai`, skill, riferimenti, script di calcolo).
-- `claude/`: plugin per Claude Code (manifest in `.claude-plugin/plugin.json`, skill e riferimenti).
+- `chatgpt/`: plugin per ChatGPT (manifest con blocco `com.openai`, skill, riferimenti, script di calcolo facoltativo).
+- `claude/`: plugin per Claude Code (manifest in `.claude-plugin/plugin.json`, skill e riferimenti; senza script, per i requisiti della directory).
 - `gemini/`: Gem per Gemini. Il testo da incollare nelle istruzioni è in `istruzioni-gem.md`; i file da caricare nella sezione Knowledge sono in `knowledge/`.
 
 ## Cosa fa
