@@ -23,6 +23,22 @@ Le risposte sono informative e possono contenere errori. Non sostituiscono un pr
 
 Il plugin non conserva documenti e non crea cartelle. Oscura i dati personali prima di condividere una busta paga: codice fiscale, IBAN, indirizzo e matricola.
 
+## Installazione
+
+**Claude Code**
+
+```
+/plugin install lavoro-chiaro --marketplace fabiotinelli/lavoro-chiaro
+```
+
+**ChatGPT**
+
+Carica il file `Lavoro-Chiaro-1.3.0.zip` dalla sezione plugin, se l'opzione è disponibile per il tuo account.
+
+**Gemini**
+
+Crea un Gem su gemini.google.com: incolla il testo di `gemini/istruzioni-gem.md` nelle istruzioni e carica i file della cartella `gemini/knowledge/` nella sezione Knowledge.
+
 ## Licenza
 
 Da definire.
