@@ -41,4 +41,4 @@ Crea un Gem su gemini.google.com: incolla il testo di `gemini/istruzioni-gem.md`
 
 ## Licenza
 
-Da definire.
+MIT. Puoi usare, modificare e ridistribuire il progetto, anche per fini commerciali, purché mantieni la nota di copyright e citi l'autore, Fabio Tinelli. Vedi il file LICENSE.
