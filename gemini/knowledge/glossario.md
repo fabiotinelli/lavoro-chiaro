@@ -1,6 +1,6 @@
 # Glossario e mappa della busta paga
 
-Autore: Fabio Tinelli
+Autore: Fabio Tinelli (https://fabiotinelli.it)
 
 Definizioni in parole semplici, valide in generale. Molte voci dipendono dal CCNL applicato e dal contratto individuale: quando un dettaglio cambia da contratto a contratto, dillo e non dare per scontato il caso dell'utente. Non usare questo file per citare importi, percentuali o scadenze.
 

@@ -30,7 +30,8 @@
         "brandColor": "#1358EC",
         "supportURL": "https://fabiotinelli.it/lavori/#contatti",
         "logo": "./assets/lavoro-chiaro.png",
-        "composerIcon": "./assets/lavoro-chiaro.png"
+        "composerIcon": "./assets/lavoro-chiaro.png",
+        "websiteURL": "https://fabiotinelli.it"
       },
       "publication": {
         "countries": [],

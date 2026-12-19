@@ -48,6 +48,10 @@ Nota per chi modifica il progetto: in `chatgpt/` ci sono due manifest con lo ste
 
 Crea un Gem su gemini.google.com: incolla il testo di `gemini/istruzioni-gem.md` nelle istruzioni e carica i file della cartella `gemini/knowledge/` nella sezione Knowledge.
 
+## Autore
+
+Fabio Tinelli, sito web: [fabiotinelli.it](https://fabiotinelli.it). Per segnalazioni, dubbi o suggerimenti scrivi dal sito o apri una segnalazione su GitHub.
+
 ## Licenza
 
 MIT. Puoi usare, modificare e ridistribuire il progetto, anche per fini commerciali, purché mantieni la nota di copyright e citi l'autore, Fabio Tinelli. Vedi il file LICENSE.

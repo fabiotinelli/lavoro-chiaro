@@ -14,7 +14,8 @@
     "capabilities": [],
     "supportURL": "https://fabiotinelli.it/lavori/#contatti",
     "logo": "./assets/lavoro-chiaro.png",
-    "composerIcon": "./assets/lavoro-chiaro.png"
+    "composerIcon": "./assets/lavoro-chiaro.png",
+    "websiteURL": "https://fabiotinelli.it"
   },
   "name": "lavoro-chiaro",
   "version": "1.3.0",

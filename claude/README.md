@@ -34,3 +34,7 @@ Le risposte sono informative e possono contenere errori. Non sono un parere lega
 ```
 /plugin install lavoro-chiaro --marketplace fabiotinelli/lavoro-chiaro
 ```
+
+## Autore
+
+Fabio Tinelli, sito web: [fabiotinelli.it](https://fabiotinelli.it). Per segnalazioni, dubbi o suggerimenti scrivi dal sito o apri una segnalazione su GitHub.
