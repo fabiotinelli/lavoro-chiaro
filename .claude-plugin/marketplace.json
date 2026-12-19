@@ -1,0 +1,14 @@
+{
+  "name": "lavoro-chiaro-marketplace",
+  "description": "Catalogo del plugin Lavoro Chiaro: busta paga, ferie, ROL, CCNL e diritti in Italia.",
+  "owner": {
+    "name": "Fabio Tinelli"
+  },
+  "plugins": [
+    {
+      "name": "lavoro-chiaro",
+      "source": "./claude",
+      "description": "Strumento informativo per capire buste paga, ferie, ROL, CCNL e diritti del lavoro dipendente in Italia."
+    }
+  ]
+}
