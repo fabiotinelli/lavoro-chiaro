@@ -1,0 +1,34 @@
+{
+  "interface": {
+    "displayName": "Lavoro Chiaro",
+    "shortDescription": "Busta paga, ferie e diritti",
+    "longDescription": "Lavoro Chiaro ti aiuta a leggere la busta paga, calcolare ferie e ROL e capire cosa prevede il tuo contratto di lavoro. Puoi confrontare due cedolini, verificare come cambia il netto o preparare una richiesta di chiarimento per l’ufficio paghe. Su richiesta prepara anche un registro mensile dei tuoi dati, da salvare tra i tuoi file.\n\nL’assistente mostra i calcoli, segnala i dati mancanti e valuta anche le possibili spiegazioni di una discrepanza. Prima di allegare documenti, oscura i dati personali superflui.\n\nIl plugin è gratuito e risponde in italiano anche a chi vive all’estero. Si riferisce alla normativa italiana e ai contratti collettivi applicabili in Italia. L’accesso dipende dalla disponibilità di ChatGPT per il tuo account.\n\nLe risposte sono informative e possono contenere errori. Per controversie, scadenze o decisioni importanti, rivolgiti a un professionista abilitato.\n\nAutore: Fabio Tinelli",
+    "developerName": "Fabio Tinelli",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Aiutami a leggere la mia busta paga.",
+      "Riepiloga ferie e permessi dai documenti.",
+      "Spiegami il CCNL indicato nel mio contratto."
+    ],
+    "brandColor": "#1358EC",
+    "capabilities": [],
+    "supportURL": "https://fabiotinelli.it/lavori/#contatti",
+    "logo": "./assets/lavoro-chiaro.png",
+    "composerIcon": "./assets/lavoro-chiaro.png"
+  },
+  "name": "lavoro-chiaro",
+  "version": "1.3.0",
+  "description": "Strumento informativo per comprendere documenti di lavoro, retribuzione, CCNL e diritti in Italia.",
+  "author": {
+    "name": "Fabio Tinelli",
+    "url": "https://fabiotinelli.it"
+  },
+  "keywords": [
+    "busta paga",
+    "CCNL",
+    "ferie",
+    "diritto del lavoro",
+    "Italia"
+  ],
+  "skills": "./skills"
+}

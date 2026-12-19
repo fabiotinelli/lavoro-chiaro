@@ -1,0 +1,28 @@
+# Lavoro Chiaro
+
+Strumento informativo in italiano per capire buste paga, ferie, ROL, CCNL e diritti del lavoro dipendente in Italia. Versione 1.3.0.
+
+Autore: Fabio Tinelli
+
+## Contenuto
+
+- `chatgpt/`: plugin per ChatGPT (manifest con blocco `com.openai`, skill, riferimenti, script di calcolo).
+- `claude/`: plugin per Claude Code (manifest in `.claude-plugin/plugin.json`, skill e riferimenti).
+- `gemini/`: Gem per Gemini. Il testo da incollare nelle istruzioni è in `istruzioni-gem.md`; i file da caricare nella sezione Knowledge sono in `knowledge/`.
+
+## Cosa fa
+
+- Spiega le voci della busta paga e confronta due cedolini.
+- Verifica saldi di ferie, ROL e permessi, e calcola differenze.
+- Segnala i dati mancanti e prepara domande per l'ufficio paghe, il sindacato o il patronato.
+- Propone un registro storico mensile anonimizzato, che l'utente salva nella propria cartella.
+
+## Limiti
+
+Le risposte sono informative e possono contenere errori. Non sostituiscono un professionista abilitato: per controversie, scadenze o decisioni importanti, rivolgiti a un consulente del lavoro, un avvocato o il patronato.
+
+Il plugin non conserva documenti e non crea cartelle. Oscura i dati personali prima di condividere una busta paga: codice fiscale, IBAN, indirizzo e matricola.
+
+## Licenza
+
+Da definire.

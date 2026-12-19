@@ -1,0 +1,10 @@
+{
+  "name": "lavoro-chiaro",
+  "version": "1.3.0",
+  "description": "Strumento informativo per comprendere buste paga, ferie, ROL, CCNL e diritti del lavoro dipendente in Italia.",
+  "author": {
+    "name": "Fabio Tinelli",
+    "url": "https://fabiotinelli.it"
+  },
+  "keywords": ["busta paga", "CCNL", "ferie", "ROL", "diritto del lavoro", "Italia"]
+}
