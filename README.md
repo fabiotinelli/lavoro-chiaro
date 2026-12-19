@@ -33,7 +33,9 @@ Il plugin non conserva documenti e non crea cartelle. Oscura i dati personali pr
 
 **ChatGPT**
 
-Carica il file `Lavoro-Chiaro-1.3.0.zip` dalla sezione plugin, se l'opzione è disponibile per il tuo account.
+Scarica `releases/Lavoro-Chiaro-1.3.0.zip` (contiene il contenuto della cartella `chatgpt/`) e caricalo dalla sezione plugin, se l'opzione è disponibile per il tuo account.
+
+Nota per chi modifica il progetto: in `chatgpt/` ci sono due manifest con lo stesso testo (`plugin.json` e `.codex-plugin/plugin.json`). Aggiornali insieme e rigenera lo ZIP.
 
 **Gemini**
 
