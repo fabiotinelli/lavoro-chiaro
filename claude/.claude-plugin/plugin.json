@@ -14,5 +14,9 @@
     "diritto del lavoro",
     "Italia"
   ],
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Lavoro Chiaro",
+  "homepage": "https://github.com/fabiotinelli/lavoro-chiaro",
+  "repository": "https://github.com/fabiotinelli/lavoro-chiaro",
+  "license": "MIT"
 }
