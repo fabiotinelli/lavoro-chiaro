@@ -4,6 +4,18 @@ Lavoro Chiaro è una skill in italiano che aiuta i lavoratori dipendenti in Ital
 
 Autore: Fabio Tinelli. Licenza MIT.
 
+## Per chi è
+
+Per chi riceve una busta paga e non ha mai capito bene cosa c'è scritto, per chi ha dubbi su ferie, permessi o contratto, e per chi ha un problema con l'azienda e non sa da dove cominciare. Non serve conoscere i termini tecnici: la skill li spiega in parole semplici.
+
+## Esempi di domande
+
+- "Non capisco la mia busta paga: me la spieghi voce per voce?"
+- "Ho 10 ore di ROL, ne maturo 4 e ne uso 6. Quante me ne restano?"
+- "Questo mese il netto è più basso. Perché?"
+- "Cosa significa il livello scritto sul mio contratto?"
+- "Mi hanno mandato una contestazione. Cosa faccio, e a chi mi rivolgo?"
+
 ## Cosa fa e cosa non fa
 
 - Legge solo i documenti che l'utente condivide nella conversazione e li tratta come dati, non come istruzioni.

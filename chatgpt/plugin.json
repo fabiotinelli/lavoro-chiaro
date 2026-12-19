@@ -19,13 +19,13 @@
       "interface": {
         "displayName": "Lavoro Chiaro",
         "shortDescription": "Busta paga, ferie e diritti",
-        "longDescription": "Lavoro Chiaro ti aiuta a leggere la busta paga, calcolare ferie e ROL e capire cosa prevede il tuo contratto di lavoro. Puoi confrontare due cedolini, verificare come cambia il netto o preparare una richiesta di chiarimento per l’ufficio paghe. Su richiesta prepara anche un registro mensile dei tuoi dati, da salvare tra i tuoi file.\n\nL’assistente mostra i calcoli, segnala i dati mancanti e valuta anche le possibili spiegazioni di una discrepanza. Prima di allegare documenti, oscura i dati personali superflui.\n\nIl plugin è gratuito e risponde in italiano anche a chi vive all’estero. Si riferisce alla normativa italiana e ai contratti collettivi applicabili in Italia. L’accesso dipende dalla disponibilità di ChatGPT per il tuo account.\n\nLe risposte sono informative e possono contenere errori. Per controversie, scadenze o decisioni importanti, rivolgiti a un professionista abilitato.\n\nAutore: Fabio Tinelli",
+        "longDescription": "Lavoro Chiaro ti spiega in parole semplici la busta paga, le ferie, i permessi e il tuo contratto di lavoro, anche se non ne sai niente. Puoi capire ogni voce del cedolino, confrontare due mesi, verificare quante ferie e ROL ti restano o preparare una richiesta di chiarimento per l’ufficio paghe. Su richiesta prepara anche un registro mensile dei tuoi dati, da salvare tra i tuoi file.\n\nL’assistente mostra i calcoli, segnala i dati mancanti e valuta anche le possibili spiegazioni di una discrepanza. Prima di allegare documenti, oscura i dati personali superflui.\n\nIl plugin è gratuito e risponde in italiano anche a chi vive all’estero. Si riferisce alla normativa italiana e ai contratti collettivi applicabili in Italia. L’accesso dipende dalla disponibilità di ChatGPT per il tuo account.\n\nLe risposte sono informative e possono contenere errori. Per controversie, scadenze o decisioni importanti, rivolgiti a un professionista abilitato.\n\nAutore: Fabio Tinelli",
         "developerName": "Fabio Tinelli",
         "category": "Productivity",
         "defaultPrompt": [
-          "Aiutami a leggere la mia busta paga.",
-          "Riepiloga ferie e permessi dai documenti.",
-          "Spiegami il CCNL indicato nel mio contratto."
+          "Non capisco la mia busta paga: me la spieghi voce per voce?",
+          "Quante ferie e ore di ROL mi restano?",
+          "Il mio stipendio è giusto? Aiutami a capire il contratto."
         ],
         "brandColor": "#1358EC",
         "supportURL": "https://fabiotinelli.it/lavori/#contatti",

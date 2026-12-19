@@ -4,6 +4,12 @@ Strumento informativo in italiano per capire buste paga, ferie, ROL, CCNL e diri
 
 Autore: Fabio Tinelli
 
+## Per chi è
+
+Per chi riceve una busta paga e non ha mai capito bene cosa c'è scritto, per chi ha dubbi su ferie, permessi o contratto, e per chi ha un problema con l'azienda e non sa da dove cominciare. Non serve saperne niente: Lavoro Chiaro spiega ogni termine in parole semplici, dice cosa è normale e cosa conviene verificare, e indica a chi rivolgersi (ufficio paghe, sindacato, patronato).
+
+Esempi di domande: "Non capisco la mia busta paga, me la spieghi voce per voce?", "Quante ferie e ROL mi restano?", "Questo mese il netto è più basso, perché?", "Mi hanno mandato una contestazione, cosa faccio?"
+
 ## Contenuto
 
 - `chatgpt/`: plugin per ChatGPT (manifest con blocco `com.openai`, skill, riferimenti, script di calcolo facoltativo).
@@ -12,7 +18,8 @@ Autore: Fabio Tinelli
 
 ## Cosa fa
 
-- Spiega le voci della busta paga e confronta due cedolini.
+- Spiega le voci della busta paga in parole semplici e confronta due cedolini.
+- Include un glossario e una mappa per leggere il cedolino, per chi parte da zero.
 - Verifica saldi di ferie, ROL e permessi, e calcola differenze.
 - Segnala i dati mancanti e prepara domande per l'ufficio paghe, il sindacato o il patronato.
 - Propone un registro storico mensile anonimizzato, che l'utente salva nella propria cartella.
